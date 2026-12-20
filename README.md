@@ -14,4 +14,12 @@ A Python-based AI Chatbot that answers 30+ college enquiry questions about fees,
 
 ## ▶️ How to Run
 ```bash
-python app.py
+python app.py```
+
+## 📝 Example
+You: What is fees?
+Bot: B.Tech fees is approx Rs. 1,10,000 per year. Scholarship is available for merit students.
+
+## 👩‍💻 Author
+*Sejal Jadhav*
+🔗 https://github.com/sejaljadhav774
